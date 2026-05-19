@@ -1,39 +1,361 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<a href="index.html">
-<img src="images/back.png"width="20px"> 
-</a>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Web Devlopment</title>
+<title>Arena Animation</title>
+
 <style>
-body
-{
-background:#E0FFFF;
-padding:0px;
-margin:0px;
-}
-header
-{
-font-size:50px;
-text-transform:uppercase;
-font-family:Arial black;
-background:teal;
-color:white;
-text-align:center;
+
+*{
+margin:0;
+padding:0;
 box-sizing:border-box;
-padding:10PX;
-box-shadow:10px 10px 10px gray;
-//width:50%;
-//margin:auto;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+left:0;
+background:rgba(15,23,42,0.92);
+backdrop-filter:blur(10px);
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.header-left{
+display:flex;
+align-items:center;
+gap:14px;
+}
+
+.top-logo{
+width:55px;
+height:55px;
+border-radius:14px;
+background:white;
+padding:6px;
+object-fit:contain;
+box-shadow:0 0 20px rgba(56,189,248,0.25);
+}
+
+.logo-text{
+font-size:28px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav{
+display:flex;
+align-items:center;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:30px;
+font-size:16px;
+font-weight:500;
+transition:0.3s;
+position:relative;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+nav a::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-5px;
+width:0%;
+height:2px;
+background:#38bdf8;
+transition:0.3s;
+}
+nav a:hover::after{
+width:100%;
+}
+
+.menu-btn{
+display:none;
+font-size:32px;
+color:white;
+cursor:pointer;
+}
+
+.hero{
+width:100%;
+min-height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:130px 8% 60px;
+gap:70px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:60px;
+line-height:1.2;
+margin-bottom:20px;
+font-weight:700;
+}
+
+.hero-text h1 span{
+color:#38bdf8;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.9;
+color:#cbd5e1;
+margin-bottom:35px;
+max-width:600px;
+}
+.buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+.btn{
+padding:15px 32px;
+border:none;
+border-radius:50px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+.btn1{
+background:#38bdf8;
+color:#0f172a;
+box-shadow:0 10px 25px rgba(56,189,248,0.3);
+}
+.btn1:hover{
+transform:translateY(-5px);
+}
+.btn2{
+background:transparent;
+border:2px solid #38bdf8;
+color:white;
+}
+.btn2:hover{
+background:#38bdf8;
+color:#0f172a;
+}
+.hero-right{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.logo-box{
+width:100%;
+max-width:470px;
+height:470px;
+background:#1e293b;
+border-radius:35px;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+position:relative;
+box-shadow:
+0 0 40px rgba(56,189,248,0.2),
+0 0 90px rgba(56,189,248,0.08);
+}
+
+.logo-box::before{
+content:'';
+position:absolute;
+width:250px;
+height:250px;
+background:#38bdf8;
+filter:blur(120px);
+opacity:0.25;
+}
+
+.logo-box img{
+width:82%;
+object-fit:contain;
+position:relative;
+transition:0.4s;
+}
+
+.logo-box img:hover{
+transform:scale(1.05);
+}
+footer{
+background:#020617;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+font-size:15px;
+}
+
+@media(max-width:950px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding-top:140px;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+.hero-text p{
+margin:auto;
+margin-bottom:30px;
+}
+
+.buttons{
+justify-content:center;
+}
+
+/* MOBILE NAVBAR */
+
+.menu-btn{
+display:block;
+}
+
+nav{
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:#0f172a;
+flex-direction:column;
+align-items:center;
+padding:20px 0;
+display:none;
+border-top:1px solid rgba(255,255,255,0.08);
+}
+
+nav a{
+margin:15px 0;
+font-size:18px;
+}
+
+#menu-toggle:checked ~ nav{
+display:flex;
+}
+
+.logo-box{
+height:330px;
+}
+
+.logo-text{
+font-size:24px;
+}
+
 }
 
 </style>
-<header>
-Web Devlopment
-</header>
 </head>
 
+<body>
 
-this site is under in construction
+<!-- HEADER -->
+
+<header>
+<div class="header-left">
+
+<img 
+class="top-logo"
+src="images/logo.png"
+alt="Arena Animation Logo">
+
+<div class="logo-text">
+Arena Animation
+</div>
+
+</div>
+
+<!-- MOBILE MENU TOGGLE -->
+
+<input type="checkbox" id="menu-toggle" hidden>
+
+<label for="menu-toggle" class="menu-btn">
+☰
+</label>
+
+<!-- NAVBAR -->
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Courses</a>
+<a href="#">About</a>
+<a href="#">Placements</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Learn <span>Animation</span>, VFX & Graphic Designing
+</h1>
+
+<p>
+Build your creative future with industry-level courses in animation,
+video editing, VFX, UI/UX and gaming. Learn from professionals and
+start your creative career with Arena Animation today.
+</p>
+
+<div class="buttons">
+
+<button class="btn btn1">
+Explore Courses
+</button>
+
+<button class="btn btn2">
+Join Now
+</button>
+
+</div>
+
+</div>
+
+<!-- RIGHT IMAGE -->
+
+<div class="hero-right">
+
+<div class="logo-box">
+
+<img 
+src="images/#" 
+alt="Arena Animation">
+
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+© 2026 Arena Animation | Designed By Me
+</footer>
 </body>
+</html>
