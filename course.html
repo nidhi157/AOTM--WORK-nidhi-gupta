@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arena Animation Courses</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+body{
+background:#f0fdfa;
+color:#0f172a;
+}
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#ffffff;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+padding:15px 5%;
+z-index:1000;
+}
+.navbar{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+.navbar a{
+text-decoration:none;
+color:#0ea5e9;
+font-weight:600;
+transition:.3s;
+
+}
+.navbar a:hover{
+color:#14b8a6;
+}
+.hero{
+height:70vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#0ea5e9,#14b8a6);
+color:white;
+}
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+.hero p{
+font-size:1.1rem;
+max-width:700px;
+}
+.course-section{
+padding:120px 8% 80px;
+min-height:100vh;
+border-bottom:1px solid #dbeafe;
+}
+.course-section h2{
+font-size:2.5rem;
+margin-bottom:20px;
+color:#0ea5e9;
+}
+.course-info{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+.course-text p{
+font-size:1.05rem;
+line-height:1.8;
+margin-bottom:15px;
+}
+.course-text ul{
+padding-left:20px;
+line-height:2;
+}
+.course-image{
+text-align:center;
+}
+.course-image img{
+width:100%;
+max-width:450px;
+border-radius:15px;
+}
+.back-top{
+display:inline-block;
+margin-top:25px;
+padding:12px 25px;
+background:#14b8a6;
+color:white;
+text-decoration:none;
+border-radius:8px;
+transition:.3s;
+}
+.back-top:hover{
+background:#0f766e;
+}
+footer{
+padding:30px;
+text-align:center;
+background:#0f172a;
+color:white;
+}
+@media(max-width:768px){
+.hero h1{
+font-size:2rem;
+}
+.course-info{
+grid-template-columns:1fr;
+}
+.navbar{
+gap:15px;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a href="#web">Web Development</a>
+<a href="#video">Video Editing</a>
+<a href="#animation">3D Animation</a>
+<a href="#vfx">VFX & Gaming</a>
+</nav>
+</header>
+<section class="hero" id="top">
+<div>
+<h1>Our Popular Courses</h1>
+<p>
+Explore industry-oriented courses at Arena Animation GTB Nagar and start your creative career today.
+</p>
+</div>
+</section>
+<section class="course-section" id="web">
+<h2>Web Development</h2>
+<div class="course-info">
+<div class="course-text">
+<p>
+Learn modern website development from beginner to professional level. Create responsive websites, landing pages and dynamic web applications.
+</p>
+
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript</li>
+<li>Responsive Web Design</li>
+<li>Bootstrap</li>
+<li>Live Website Projects</li>
+</ul>
+
+<a href="#top" class="back-top">Back To Top</a>
+</div>
+
+<div class="course-image">
+<img src="images/ph1.jpg" alt="Web Development">
+</div>
+
+</div>
+</section>
+<section class="course-section" id="video">
+<h2>Video Editing</h2>
+<div class="course-info">
+<div class="course-text">
+<p>
+Become a professional video editor by learning cinematic editing, transitions, motion graphics and visual storytelling techniques.
+</p>
+<ul>
+<li>Adobe Premiere Pro</li>
+<li>After Effects</li>
+<li>Motion Graphics</li>
+<li>Cinematic Editing</li>
+<li>Color Correction</li>
+<li>YouTube Video Editing</li>
+</ul>
+<a href="#top" class="back-top">Back To Top</a>
+</div>
+
+<div class="course-image">
+<img src="images/ph2.jpg" alt="Video Editing">
+</div>
+</div>
+</section>
+<section class="course-section" id="animation">
+<h2>3D Animation</h2>
+<div class="course-info">
+<div class="course-text">
+<p>
+Learn industry-standard 3D animation tools and create characters, environments and animated films using modern workflows.
+</p>
+
+<ul>
+<li>Autodesk Maya</li>
+<li>Blender</li>
+<li>Character Animation</li>
+<li>Rigging</li>
+<li>Texturing</li>
+<li>Lighting & Rendering</li>
+</ul>
+
+<a href="#top" class="back-top">Back To Top</a>
+
+</div>
+
+<div class="course-image">
+<img src="images/3d.jpg" alt="3D Animation">
+</div>
+
+</div>
+
+</section>
+<section class="course-section" id="vfx">
+
+<h2>VFX & Gaming</h2>
+
+<div class="course-info">
+<div class="course-text">
+<p>
+Master visual effects, compositing, game design and real-time rendering to build a career in the entertainment and gaming industry.
+</p>
+<ul>
+<li>Visual Effects (VFX)</li>
+<li>Compositing</li>
+<li>Green Screen Editing</li>
+<li>Game Design Basics</li>
+<li>Unity Engine</li>
+<li>Unreal Engine</li>
+</ul>
+
+<a href="#top" class="back-top">Back To Top</a>
+
+</div>
+
+<div class="course-image">
+<img src="images/vfx.jpg" alt="Gaming">
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Arena Animation GTB Nagar | All Rights Reserved
+</footer>
+
+</body>
+</html>
